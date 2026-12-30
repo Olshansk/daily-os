@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Daily Os</title>
+    <link>https://github.com/Olshansk/daily-os</link>
+    <description>One small discovery every day, across disciplines.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 29 Dec 2026 14:02:00 +0000</lastBuildDate>
+    <item>
+      <title>How to write down a dance</title>
+      <link>https://github.com/Olshansk/daily-os/blob/main/entries/2026-12-29-benesh-movement-notation.md</link>
+      <guid isPermaLink="true">https://github.com/Olshansk/daily-os/blob/main/entries/2026-12-29-benesh-movement-notation.md</guid>
+      <pubDate>Tue, 29 Dec 2026 14:02:00 +0000</pubDate>
+      <description>&lt;p&gt;Oo… Did you know that ballet has its own equivalent of sheet music?&lt;/p&gt;
+&lt;p&gt;Benesh Movement Notation is a system for writing choreography on a page. Instead of representing musical pitches, its five horizontal lines map to landmarks on the human body. Symbols describe the positions of hands and feet, including whether they are in front of, behind, or aligned with the body. Consecutive frames record movement over time, and the score can synchronize with musical beats.&lt;/p&gt;
+&lt;p&gt;Imagine a dancer standing on one leg, with the other leg extended behind and one arm raised. A notator can describe that pose with just a few symbols, then specify how the dancer moves into the next position. A company can use the resulting score to restage choreography years later, even without the original choreographer in the room.&lt;/p&gt;
+&lt;p&gt;I find this fascinating because both a recording and a notation preserve a performance, but the notation captures its underlying instructions. One lets you watch the dance; the other helps you reconstruct it.&lt;/p&gt;
+&lt;p&gt;Royal Academy of Dance illustrated guide: https://www.royalacademyofdance.org/app/uploads/2019/02/26144126/BMNscore1.pdf#page=2&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why filmmakers record silence</title>
+      <link>https://github.com/Olshansk/daily-os/blob/main/entries/2026-12-28-room-tone.md</link>
+      <guid isPermaLink="true">https://github.com/Olshansk/daily-os/blob/main/entries/2026-12-28-room-tone.md</guid>
+      <pubDate>Mon, 28 Dec 2026 14:04:42 +0000</pubDate>
+      <description>&lt;p&gt;🥣 Today's O: Room tone&lt;/p&gt;
+&lt;p&gt;One of the stranger rituals on a film set happens after the actors finish speaking. Everyone stops moving and stays quiet while the sound crew records roughly a minute of what sounds like nothing.&lt;/p&gt;
+&lt;p&gt;But that recording isn't silent. Every room has a subtle acoustic fingerprint: an air conditioner humming, traffic through a window, the buzz of lights, even the way sound reflects off the walls. Filmmakers call this room tone.&lt;/p&gt;
+&lt;p&gt;Imagine a conversation filmed in several takes. An editor removes a hesitation, switches to another take and inserts a pause before an important response. If that gap contains digital silence instead of the room's natural background noise, you may hear an abrupt change even if you can't explain what's wrong. By laying a little recorded room tone beneath the edit, the conversation feels continuous.&lt;/p&gt;
+&lt;p&gt;The fascinating part is that something you almost never consciously notice can be essential to making an experience feel real.&lt;/p&gt;
+&lt;p&gt;Next time you're watching a quiet scene in a movie, listen to what you can hear when nobody is talking.&lt;/p&gt;
+&lt;p&gt;Further reading: David Tamés' introduction to film sound: https://writingwithacamera.com/Introduction-to-Cinema/1.7-Sound&lt;br /&gt;Smithsonian's storytelling field guide, p. 17: https://museumonmainstreet.org/sites/default/files/storytelling_field_guide_digital_small_size.pdf#page=17&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
