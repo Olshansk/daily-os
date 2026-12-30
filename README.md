@@ -7,7 +7,7 @@ Each entry explains one fascinating idea beyond the usual technology and economi
 - [Read the archive](entries/)
 - [RSS 2.0 feed](feed.xml)
 
-The repository is private by default; its RSS file requires authorized GitHub access. An ordinary unauthenticated RSS reader won't be able to fetch it unless the archive is made public.
+Subscribe in any RSS reader: **[https://raw.githubusercontent.com/Olshansk/daily-os/main/feed.xml](https://raw.githubusercontent.com/Olshansk/daily-os/main/feed.xml)**. No GitHub account or authentication required.
 
 ## Archive convention
 
